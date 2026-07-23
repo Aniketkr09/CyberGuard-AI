@@ -162,7 +162,7 @@ CyberGuard-AI/
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/CyberGuard-AI.git
+git clone https://github.com/Aniketkr09/CyberGuard-AI.git
 ```
 
 Move into project directory:
